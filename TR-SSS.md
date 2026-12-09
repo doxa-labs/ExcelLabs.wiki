@@ -33,7 +33,7 @@ Her thread için ayrı bir `ExcelWorkbook`, hücre listesi ya da `ExcelStreamWri
 Excel'deki gibi sayfa başına 1.048.576 satır ve 16.384 sütun. Birkaç yüz bin hücreden sonra [`ExcelStreamWriter`](TR-Buyuk-Dosyalar) kullan.
 
 **Hangi .NET sürümleri destekleniyor?**
-.NET Framework 4.6.2 ve üstü, .NET Core 2.0 ve üstü, .NET 5'ten .NET 10'a, Mono, Xamarin ve Unity. Excel.Labs, Microsoft desteği bittikten sonra da bu sürümleri desteklemeye devam eder. Bkz. [platform grafiği](https://github.com/doxa-labs/ExcelLabs/blob/master/README.tr.md).
+.NET Framework 4.6.2 ve üstü, .NET Core 2.0 ve üstü, .NET 5'ten .NET 11'e, Mono, Xamarin ve Unity. Excel.Labs, Microsoft desteği bittikten sonra da bu sürümleri desteklemeye devam eder. Bkz. [platform grafiği](https://github.com/doxa-labs/ExcelLabs/blob/master/README.tr.md).
 
 **Hatayı ya da güvenlik sorununu nereye bildireyim?**
 Hatalar: [issues](https://github.com/doxa-labs/ExcelLabs/issues). Güvenlik sorunları: gizli olarak, bkz. [SECURITY.md](https://github.com/doxa-labs/ExcelLabs/blob/master/SECURITY.md).

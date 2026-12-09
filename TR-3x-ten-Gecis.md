@@ -3,7 +3,7 @@
 # 3.x'ten Geçiş
 
 ```
-dotnet add package Excel.Labs --version 4.3.0
+dotnet add package Excel.Labs --version 4.3.1
 ```
 
 4.3.0, NuGet'teki ilk 4.x paketidir. Mevcut kod çalışmaya devam eder: `SaveFile`, `SaveFileWithCleanXmlText`, `CleanTextForXml`, `ColumnIndexToColumnLetter` ve `Cellx` aynı imzaya sahip.

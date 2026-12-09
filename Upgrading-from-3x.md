@@ -3,7 +3,7 @@
 # Upgrading from 3.x
 
 ```
-dotnet add package Excel.Labs --version 4.3.0
+dotnet add package Excel.Labs --version 4.3.1
 ```
 
 4.3.0 is the first 4.x package on NuGet. Existing code keeps working: `SaveFile`, `SaveFileWithCleanXmlText`, `CleanTextForXml`, `ColumnIndexToColumnLetter` and `Cellx` have the same signatures.

@@ -10,7 +10,7 @@ Excel.Labs, C# ile `.xlsx` dosyası üretir. Başka bir pakete ya da kurulu Exce
 dotnet add package Excel.Labs
 ```
 
-Paket .NET Standard 2.0 hedefler: .NET Framework 4.6.2 ve üstünde, .NET Core 2.0 ve üstünde, .NET 5'ten .NET 10'a kadar çalışır.
+Paket .NET Standard 2.0 hedefler: .NET Framework 4.6.2 ve üstünde, .NET Core 2.0 ve üstünde, .NET 5'ten .NET 11'e kadar çalışır.
 
 ## 2. İlk dosya
 

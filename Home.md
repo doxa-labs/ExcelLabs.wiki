@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/602600/144003492-52eb4611-acaf-4f42-94bf-236b252264c8.png" height="96" alt="ExcelLabs">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/doxa-labs/ExcelLabs/master/docs/brand/logo-white.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/doxa-labs/ExcelLabs/master/docs/brand/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/doxa-labs/ExcelLabs/master/docs/brand/logo-dark.svg" height="96" alt="ExcelLabs">
+  </picture>
 </p>
 
 <h3 align="center">Create Excel files from C#. No dependencies, one small DLL, every .NET.</h3>

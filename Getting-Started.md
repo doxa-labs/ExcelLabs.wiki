@@ -10,7 +10,7 @@ Excel.Labs writes `.xlsx` files from C#. It needs no other package and no Excel 
 dotnet add package Excel.Labs
 ```
 
-The package targets .NET Standard 2.0: it works on .NET Framework 4.6.2+, .NET Core 2.0+ and .NET 5 to .NET 10.
+The package targets .NET Standard 2.0: it works on .NET Framework 4.6.2+, .NET Core 2.0+ and .NET 5 to .NET 11.
 
 ## 2. Write your first file
 

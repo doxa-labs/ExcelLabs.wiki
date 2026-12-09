@@ -1,1 +1,1 @@
-Excel.Labs · MIT license · © 2019-2026 Doxa Labs Ltd · [Report a bug / Hata bildir](https://github.com/doxa-labs/ExcelLabs/issues) · Examples tested with Excel.Labs 4.3.0 / Örnekler Excel.Labs 4.3.0 ile denendi
+Excel.Labs · MIT license · © 2019-2026 Doxa Labs Ltd · [Report a bug / Hata bildir](https://github.com/doxa-labs/ExcelLabs/issues) · Examples tested with Excel.Labs 4.3.1 / Örnekler Excel.Labs 4.3.1 ile denendi

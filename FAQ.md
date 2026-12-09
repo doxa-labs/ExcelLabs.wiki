@@ -33,7 +33,7 @@ Build one `ExcelWorkbook`, cell list or `ExcelStreamWriter` per thread. Separate
 1,048,576 rows and 16,384 columns per sheet, as in Excel. Use [`ExcelStreamWriter`](Large-Files) above a few hundred thousand cells.
 
 **Which .NET versions?**
-.NET Framework 4.6.2+, .NET Core 2.0+, .NET 5 to .NET 10, Mono, Xamarin and Unity. Excel.Labs keeps supporting versions after Microsoft ends their support. See the [platform chart](https://github.com/doxa-labs/ExcelLabs#platform-support).
+.NET Framework 4.6.2+, .NET Core 2.0+, .NET 5 to .NET 11, Mono, Xamarin and Unity. Excel.Labs keeps supporting versions after Microsoft ends their support. See the [platform chart](https://github.com/doxa-labs/ExcelLabs#platform-support).
 
 **Where do I report a bug or a security problem?**
 Bugs: [issues](https://github.com/doxa-labs/ExcelLabs/issues). Security problems: privately, see [SECURITY.md](https://github.com/doxa-labs/ExcelLabs/blob/master/SECURITY.md).
